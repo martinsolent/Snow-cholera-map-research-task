@@ -38,6 +38,11 @@ code{background:var(--paper2);padding:.05rem .35rem;border-radius:3px;font-size:
 figure{margin:1rem 0 1.6rem;background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:.6rem;max-width:56rem}
 figure img{display:block;width:100%;height:auto;border-radius:3px}
 figcaption{font-size:.88rem;color:var(--ink2);padding:.5rem .2rem 0}
+section.video{background:var(--white);border:1px solid var(--rule);border-left:5px solid var(--gold);border-radius:6px;padding:1rem 1.2rem 1.1rem;margin:0 0 2rem;max-width:56rem}
+section.video h2{margin:0 0 .3rem;font-size:1.35rem;border:0;padding:0}
+section.video p{margin:.2rem 0 .7rem}
+section.video video{display:block;width:100%;height:auto;border-radius:4px;background:#000}
+section.video .vlinks{margin:.7rem 0 0;font-size:.9rem}
 blockquote{margin:1rem 0;padding:.6rem 1rem;background:var(--paper2);border-left:4px solid var(--gold);border-radius:4px;max-width:46rem}
 blockquote p{margin:.2rem 0}
 table{border-collapse:collapse;width:100%;max-width:56rem;margin:1rem 0;background:var(--white);font-size:.95rem}
@@ -49,7 +54,7 @@ footer{text-align:center;font-size:.85rem;color:var(--ink2);padding:0 1rem 2rem}
 @media (max-width:900px){.layout{grid-template-columns:1fr}nav.toc{position:static}}
 @media print{
  body{background:#fff;font-size:11pt} header{background:#fff;color:#000;padding:0 0 1rem;border-bottom:2px solid #000} header .kick,.badge{color:#000;background:none;padding:0}
- nav.toc,.top,.skip{display:none} .layout{display:block;padding:0}
+ nav.toc,.top,.skip,section.video video{display:none} .layout{display:block;padding:0}
  figure{break-inside:avoid;border:none;padding:0} h2,h3{break-after:avoid} a{color:#000;text-decoration:none}
  table,tr{break-inside:avoid} th{background:#eee;color:#000}
 }
@@ -64,8 +69,19 @@ footer{text-align:center;font-size:.85rem;color:var(--ink2);padding:0 1rem 2rem}
   <span class="badge">For tutors only: this guide contains the answer</span>
 </div></header>
 <div class="layout">
-  <nav class="toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#1-what-the-task-is-for">1. What the task is for</a></li><li><a href="#2-before-the-session">2. Before the session</a></li><li><a href="#3-running-the-session">3. Running the session</a></li><li><a href="#4-the-student-workflow-step-by-step">4. The student workflow, step by step</a></li><li><a href="#5-supporting-students">5. Supporting students</a></li><li><a href="#6-what-good-work-looks-like">6. What good work looks like</a></li><li><a href="#7-wrapping-up">7. Wrapping up</a></li><li><a href="#8-what-students-should-take-away">8. What students should take away</a></li><li><a href="#9-troubleshooting">9. Troubleshooting</a></li><li><a href="#data-and-sources">Data and sources</a></li></ol><button type="button" class="print" onclick="window.print()">Print or save as PDF</button></nav>
+  <nav class="toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#vidTitle">Tutor explainer video</a></li><li><a href="#1-what-the-task-is-for">1. What the task is for</a></li><li><a href="#2-before-the-session">2. Before the session</a></li><li><a href="#3-running-the-session">3. Running the session</a></li><li><a href="#4-the-student-workflow-step-by-step">4. The student workflow, step by step</a></li><li><a href="#5-supporting-students">5. Supporting students</a></li><li><a href="#6-what-good-work-looks-like">6. What good work looks like</a></li><li><a href="#7-wrapping-up">7. Wrapping up</a></li><li><a href="#8-what-students-should-take-away">8. What students should take away</a></li><li><a href="#9-troubleshooting">9. Troubleshooting</a></li><li><a href="#data-and-sources">Data and sources</a></li></ol><button type="button" class="print" onclick="window.print()">Print or save as PDF</button></nav>
   <main id="content">
+  <section class="video" aria-labelledby="vidTitle">
+    <h2 id="vidTitle">Watch first: the tutor explainer video</h2>
+    <p>A short overview of setting up the task, supporting students and wrapping up. Captions are available from the CC button.</p>
+    <video controls preload="metadata" playsinline poster="out-puts/images/session-guide/tutor-video-poster.jpg" width="1920" height="1080">
+      <source src="out-puts/videos/tutor-guide-explainer.mp4" type="video/mp4">
+      <track kind="captions" src="out-puts/videos/tutor-guide-explainer.vtt" srclang="en" label="English">
+      <p>Your browser can&rsquo;t play this video. <a href="out-puts/videos/tutor-guide-explainer.mp4">Download the tutor explainer video</a>.</p>
+    </video>
+    <p class="vlinks"><a href="out-puts/videos/tutor-guide-explainer.mp4" download>Download the video</a> &middot; <a href="out-puts/videos/tutor-guide-explainer.srt" download>Download captions (.srt)</a> &middot; <a href="out-puts/videos/broad-street-pump-explainer.mp4">Student explainer video</a></p>
+  </section>
+  
 <p>This guide is for tutors running the task with undergraduate research methods students. It covers setting up, what students see at each step (with screenshots), how to support them, what good work looks like, and how to wrap up the session.</p>
 <p>There's a companion video for tutors in <code>out-puts/videos/tutor-guide-explainer.mp4</code>. The student explainer video, <code>out-puts/videos/broad-street-pump-explainer.mp4</code>, can be shared with students before or during the session.</p>
 <p>The guide includes the answer, so share it with tutors only. Pump letters are shuffled every time the page loads, so the letters in these screenshots won't match what students see.</p>

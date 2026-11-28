@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.350 --> 00:00:10.739
+This video is for tutors running the Broad Street Pump research task. It covers setting the task up, supporting students while they work, what to expect, and how to wrap up the session.
+
+2
+00:00:11.650 --> 00:00:30.316
+Students take the role of John Snow during the Soho cholera outbreak of 1854. The pump is the hook. What matters is the method: testing competing hypotheses, using simple spatial analysis, spotting comparison groups, explaining outliers, and combining numbers with people's accounts.
+
+3
+00:00:31.216 --> 00:00:47.878
+Before the session, share the task link from GitHub Pages, or add it to Moodle. Check that sound works on the room's machines, and share the student explainer video. Most importantly, work through the task yourself, including a wrong verdict, so you know where students are likely to get stuck.
+
+4
+00:00:48.783 --> 00:00:59.663
+When students open the page, they click Begin. A short intro with sound takes them back to Soho, and shows the deaths mounting day by day. The pumps aren't shown, so it doesn't give the answer away.
+
+5
+00:01:00.550 --> 00:01:12.518
+In the analysis stage, students select pumps, compare them in the table, draw rings and switch on map layers. Encourage them to compare several pumps, rather than settling on the first one that looks likely.
+
+6
+00:01:13.416 --> 00:01:23.784
+The interviews add local knowledge. The workhouse and the brewery shared the same air, but not the same water. This is a good moment to ask: which hypothesis does that support, and why?
+
+7
+00:01:24.683 --> 00:01:41.195
+If students get stuck, the help button tells them what to do next, and offers three hints that reveal a little more each time, without naming the pump. A prompt also appears if they make no progress for a couple of minutes. Hints used are recorded in the report, so you can see who needed support.
+
+8
+00:01:42.083 --> 00:01:55.011
+Students need three pieces of evidence before they can make a verdict. A wrong call costs a day, and shows how many people really died that day. Treat wrong calls as learning. Ask what evidence they relied on, and what they missed.
+
+9
+00:01:55.916 --> 00:02:10.124
+Good work compares several pumps, and uses both numbers and interviews as evidence. Strong students explain the exceptions, and are honest about the limits of the data. There's no set time for the task, so let students work at their own pace.
+
+10
+00:02:11.016 --> 00:02:26.013
+Once students find the pump, the debrief shows the epidemic curve, and tests the popular myth about the pump handle. A closing sequence then shows who mapped disease before Snow, what he did differently, and his grand experiment with two London water companies.
+
+11
+00:02:26.916 --> 00:02:40.506
+In the wrap-up, draw out the main point. Snow wasn't the first to map disease. What made his work different was the method. He tested an idea that could be proved wrong, compared groups, explained the outliers, and combined numbers with interviews.
+
+12
+00:02:41.416 --> 00:02:56.776
+These five questions apply to research in any subject that uses data, from public health and economics to computing, criminology and the social sciences. Ask students to name an example from their own subject, and to use the questions in their reflection.
+
+13
+00:02:57.683 --> 00:03:10.867
+Everything you need is in the repository: the task itself, the README with student instructions, a session guide with screenshots of every step and notes for the discussion, and both explainer videos. Enjoy running the session.
