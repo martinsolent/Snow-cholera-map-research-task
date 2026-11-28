@@ -1,1 +1,152 @@
-# Snow-cholera-map-research-task
+# The Broad Street Pump: a cholera detective game
+
+An interactive map game for undergraduate **research methods**. Students play Dr John Snow during the 1854 cholera outbreak in Soho, London. They analyse real data and gather local evidence to work out which water pump caused the outbreak.
+
+- **File:** `broad-street-pump-game.html` (a single self-contained file: HTML, CSS and JavaScript, no internet connection needed)
+- **Time:** 30–45 minutes to play, plus 20–30 minutes of seminar discussion
+- **Works in:** any modern browser on desktop or tablet. It can be hosted on GitHub Pages or embedded in Moodle.
+
+---
+
+## 1. Background
+
+In late August 1854, cholera broke out around Broad Street (now Broadwick Street) in Soho. More than 500 people died in about ten days. At the time, most doctors believed in **miasma theory**: that disease spread through foul air.
+
+John Snow, a London physician, thought cholera spread through **contaminated water**. To test this, he:
+
+1. **Mapped the deaths.** He plotted each death at the victim's home and found they clustered around one public pump.
+2. **Used local knowledge.** With help from the Reverend Henry Whitehead, he talked to residents to find out where they actually got their water.
+3. **Explained the exceptions.**
+   - A workhouse right next to the pump had very few deaths because it had its own well.
+   - Brewery workers drank beer, or water from the brewery's own well, and none of them died.
+   - A woman who died in Hampstead, miles away, had Broad Street water brought to her every day.
+4. **Persuaded the authorities** to remove the pump handle on 8 September 1854.
+
+Snow was not the first person to map disease. His work is a landmark because he **combined spatial data with qualitative evidence to test a hypothesis**, which is a core idea in research methods.
+
+> **A note on the popular story:** deaths had already peaked (2 September) and were falling before the handle was removed. Many residents had also fled the area. Removing the handle probably helped, but the data alone can't prove that it ended the outbreak. The game's debrief asks students to think about this.
+
+---
+
+## 2. Learning outcomes
+
+By the end of the activity, students should be able to:
+
+- Explain how **competing hypotheses** (miasma vs water) predict different patterns in data
+- Use simple **spatial analysis**: nearest-facility areas (Voronoi/Thiessen polygons), distance, and density
+- Recognise **natural experiments** and **control groups** in observational data
+- Explain why **outliers and exceptions** must be investigated, not ignored
+- Combine **quantitative** (map) and **qualitative** (interview) evidence in a **mixed-methods** argument
+- Reflect critically on **data quality**, measurement choices and the limits of historical data
+
+---
+
+## 3. Student instructions
+
+### Your role
+You are Dr John Snow. You need to find out which of the 13 pumps is causing the outbreak and convince the parish Board of Guardians to close it.
+
+The pumps are labelled **A to M at random** each time the game loads, so you can't guess from the names. You need to work it out from the evidence.
+
+### The map
+| Symbol | Meaning |
+|---|---|
+| Red dot | One death, plotted at the victim's home |
+| Blue circle with a letter | A public water pump |
+| Gold diamond | A place you can investigate (interview) |
+
+- **Zoom:** scroll, or use the **+ / −** buttons. Use **↺** to reset the view.
+- **Pan:** click and drag the map.
+- **Inspect:** hover over or click any dot or pump.
+
+### Step 1: Brief
+Read the background and the two hypotheses:
+- **H1, miasma:** deaths should follow bad smells, low ground and wind.
+- **H2, water:** deaths should centre on a single water source.
+
+Keep an eye on your **evidence board**. It fills up as you investigate.
+
+### Step 2: Analyse
+- **Click pumps** on the map (or rows in the table) to see how many deaths are nearer to that pump than to any other.
+- **Compare all pumps** in the table. Click a column heading to sort it.
+- **Use the ring tool.** Draw a circle around a pump, or around any point on the map, and change the radius. It counts the deaths inside and works out the density.
+- **Try the map layers:**
+  - *Density glow* shows where deaths concentrate
+  - *Colour deaths by nearest pump* colours each death by its closest pump
+  - *Nearest-pump areas* shows the area each pump serves
+
+### Step 3: Interview
+Click the gold diamonds on the map, or the cards in the **Interview** tab, to gather local knowledge:
+- The Poland Street workhouse
+- The brewery
+- The death in Hampstead
+- Deaths that sit nearer another pump
+- An examination of the water
+
+For each one, ask yourself: **does this support H1 or H2, and why?**
+
+### Step 4: Verdict
+- You need **at least 3 pieces of evidence** before the Board will listen.
+- Choose a pump and write **1–3 sentences** explaining your reasoning, citing your evidence.
+- **Be careful:** a wrong call costs a day, and the game shows how many people really died that day.
+- Use **Copy my report** to save your answer for submission.
+
+### Step 5: Debrief
+When you identify the right pump, the handle comes off and the **Debrief** tab opens. It shows:
+- The real pump names
+- The epidemic curve, with a table view
+- What made Snow's argument work
+- Discussion questions for your seminar
+
+### Ranks
+Your rank depends on how much evidence you gathered and how many wrong calls you made: **Chief Medical Officer**, **Epidemiologist**, **Inquiring Physician** or **Persistent Investigator**. Aim for at least 6 pieces of evidence and no wrong calls.
+
+---
+
+## 4. What to submit
+
+Paste your copied report into the submission area. It should include:
+
+1. The pump you chose
+2. The evidence you gathered
+3. Your written reasoning
+
+Then add a short reflection (150–250 words) answering:
+
+- Which single piece of evidence was most persuasive, and why?
+- What are the limitations of this data and method?
+
+---
+
+## 5. Seminar discussion questions
+
+1. Snow wasn't the first to map disease. What did his analysis add beyond plotting dots?
+2. Straight-line distance puts about 219 deaths nearer another pump, but Snow's walking-route check found about 10. How do measurement choices change the evidence?
+3. Which parts of the evidence are correlational, and which come close to a natural experiment? What would a modern study add?
+4. Deaths are plotted at home addresses. What do people do during the day that the map can't show? (Think about the ecological fallacy and exposure misclassification.)
+5. The digitised map has fewer deaths (578) than Snow's own count (596). How should researchers handle incomplete or digitised historical data?
+6. Why do popular retellings turn this into a simple story? What gets lost?
+
+---
+
+## 6. Notes for tutors
+
+- **The answer** is the Broad St pump. It's in the middle of the cluster, and about 62% of the deaths are nearer to it than to any other pump.
+- **Pin locations:** the workhouse and brewery pins are approximate. They're placed in gaps in the death data near the pump, not at surveyed addresses.
+- **Distance:** "nearest pump" uses straight-line distance. Snow used walking routes, and this difference is a useful discussion point.
+- **Simplifications:** the clues are written in plain language and simplify a long and complicated investigation. Workhouse figures vary between sources (530–535 inmates).
+- **Hosting:**
+  - *GitHub Pages:* commit the HTML file to your repository and link to it.
+  - *Moodle:* upload it as a File resource set to "open", or embed it in a Page using an `<iframe>` pointing at the hosted URL.
+- **Replay:** the pump letters are re-shuffled every time the page loads, so students can replay it or compare their results.
+
+---
+
+## 7. Data and sources
+
+- **Data:** 578 deaths, 13 pumps, the street layout and daily death counts, digitised from Snow's 1855 map by R. Dodson and W. Tobler (NCGIA). Distributed in the R package **HistData** (`Snow.deaths`, `Snow.pumps`, `Snow.streets`, `Snow.dates`), maintained by M. Friendly.
+- Snow, J. (1855). *On the Mode of Communication of Cholera* (2nd ed.). London: John Churchill.
+- Koch, T. & Denike, K. (2009). Crediting his critics' concerns: Remaking John Snow's map of Broad Street cholera, 1854. *Social Science & Medicine*, 69, 1246–1251.
+- UCLA Fielding School of Public Health, *John Snow* site: https://epi-snow.ph.ucla.edu/
+- Cholera and the Thames, *Dr John Snow and Reverend Whitehead*: https://www.choleraandthethames.co.uk/cholera-in-london/cholera-in-soho/
+- HistData documentation: https://rdrr.io/cran/HistData/man/Snow.html
