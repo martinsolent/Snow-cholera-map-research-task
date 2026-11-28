@@ -42,6 +42,9 @@ By the end of the activity, students should be able to:
 
 ## 3. Student instructions
 
+### The intro
+When the page opens, a short animated intro takes you back to London in 1854 and sets the scene. When it finishes, click **Enter task**. You can skip it at any time with **Skip intro** or the Esc key. Using **Start again** takes you straight back to the task without replaying the intro.
+
 ### Your role
 You are Dr John Snow. You need to find out which of the 13 pumps is causing the outbreak and convince the parish Board of Guardians to close it.
 
