@@ -2,7 +2,7 @@
 
 An interactive map task for undergraduate **research methods**. Students take the role of Dr John Snow during the 1854 cholera outbreak in Soho, London. They analyse real data and gather local evidence to work out which water pump caused the outbreak.
 
-- **File:** `index.html` (a single self-contained file: HTML, CSS and JavaScript, no internet connection needed). The explainer video and its captions are in `out-puts/videos/`.
+- **Files:** `index.html` holds the whole task (HTML, CSS and JavaScript, no internet connection needed). The intro soundscape is `out-puts/audio/victorian-street.mp3`; without it the task still works, just silently. The explainer video and its captions are in `out-puts/videos/`.
 - **Works in:** any modern browser on desktop or tablet. It can be hosted on GitHub Pages or embedded in Moodle.
 
 ---
@@ -43,7 +43,7 @@ By the end of the activity, students should be able to:
 ## 3. Student instructions
 
 ### The intro
-When the page opens, a short animated intro takes you back to London in 1854 and sets the scene. When it finishes, click **Enter task**. You can skip it at any time with **Skip intro** or the Esc key. Using **Start again** takes you straight back to the task without replaying the intro.
+When the page opens, click **Begin** to start a short animated intro that takes you back to London in 1854. It has a soundscape of a busy Victorian street, so turn your sound on. You can turn it off with the **Sound** button. When the intro finishes, click **Enter task**. You can skip it at any time with **Skip intro** or the Esc key. Using **Start again** takes you straight back to the task without replaying the intro.
 
 ### Your role
 You are Dr John Snow. You need to find out which of the 13 pumps is causing the outbreak and convince the parish Board of Guardians to close it.
@@ -61,6 +61,14 @@ The pumps are labelled **A to M at random** each time the task loads, so you can
 - **Pan:** click and drag the map.
 - **Inspect:** hover over or click any dot or pump.
 - **Start again:** the button in the top bar takes you back to the beginning. It clears your evidence, any wrong calls and your verdict, and shuffles the pump letters. If you've already started, click it twice to confirm.
+
+### Getting help
+If you're stuck, click **Stuck? Get help** in the bottom-right corner. The help panel shows:
+- **What to do next**, based on how far you've got, with a button that takes you to the right tab
+- **Hints for finding the pump**. There are three, and each one gives a little more away. None of them names the pump.
+- Tips on making sense of the interviews and using the map, and a short glossary of terms such as miasma, nearest-pump area and outlier
+
+If you go a couple of minutes without making progress, a small prompt suggests what to try next. You can ignore it. The number of hints you used is included in your copied report.
 
 ### Step 1: Brief
 Read the background and the two hypotheses:
@@ -100,6 +108,7 @@ When you identify the right pump, the handle comes off and the **Debrief** tab o
 - The epidemic curve, with a table view
 - What made Snow's argument work
 - Discussion questions for your seminar
+- A button that opens a closing sequence, **What Snow's work means for research**. Step through it with **Next** and **Back** (or the arrow keys). It covers who mapped disease before Snow, what he did differently, his "grand experiment" with the south London water companies, how the same methods are used across subjects today, and five questions to take into your own research.
 
 ### Your outcome
 Your outcome depends on how much evidence you gathered and how many wrong calls you made: **Chief Medical Officer**, **Epidemiologist**, **Inquiring Physician** or **Persistent Investigator**. Aim for at least 6 pieces of evidence and no wrong calls.
@@ -113,6 +122,7 @@ Paste your copied report into the submission area. It should include:
 1. The pump you chose
 2. The evidence you gathered
 3. Your written reasoning
+4. How many hints you used (added automatically)
 
 Then add a short reflection (150–250 words) answering:
 
