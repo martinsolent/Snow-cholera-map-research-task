@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Broad Street Pump: a cholera detective game</title>
+<title>The Broad Street Pump: a cholera research task</title>
 <style>
 :root{
   --paper:#f4ecd8; --paper2:#ebe0c3; --ink:#2b2418; --ink2:#5a4e3a; --rule:#cdbf9c;
@@ -113,7 +113,7 @@ ol.q li{margin:.4rem 0}
       <p>Cholera has struck the Broad Street area of Soho. Within days hundreds of people have died. Most doctors believe the disease spreads through foul air (<i>miasma</i>). You suspect something else: that it travels in <b>contaminated drinking water</b>.</p>
       <p>The map shows <b>578 deaths</b> (red dots, plotted at the victims' homes) and <b>13 public pumps</b> (blue circles, lettered at random so you can't just guess from the name). Your job is to find the pump responsible and persuade the parish Board of Guardians to act.</p>
       <div class="note"><b>Two competing hypotheses</b><br>H1 &mdash; <i>Miasma:</i> disease spreads through bad air, so deaths should follow smells, wind and low ground.<br>H2 &mdash; <i>Water:</i> disease spreads through one contaminated water source, so deaths should centre on a single pump.</div>
-      <h3>How to play</h3>
+      <h3>How to complete the task</h3>
       <ol>
         <li><b>Analyse</b> &mdash; select pumps, compare how many deaths are nearest each one, draw rings, switch on map layers.</li>
         <li><b>Interview</b> &mdash; click the gold diamonds on the map (or the cards) to gather local knowledge. Numbers alone aren't enough.</li>
@@ -121,7 +121,7 @@ ol.q li{margin:.4rem 0}
       </ol>
       <h3>Your evidence board</h3>
       <ul class="evi" id="evi"></ul>
-      <p class="small">Data: 578 deaths, 13 pumps, streets and daily counts digitised from Snow's 1855 map (Dodson &amp; Tobler; R package <i>HistData</i>, M. Friendly). The map has fewer deaths than Snow's own tally of 596, so treat it as a teaching dataset. This is a game for teaching; it simplifies a complicated historical investigation.</p>
+      <p class="small">Data: 578 deaths, 13 pumps, streets and daily counts digitised from Snow's 1855 map (Dodson &amp; Tobler; R package <i>HistData</i>, M. Friendly). The map has fewer deaths than Snow's own tally of 596, so treat it as a teaching dataset. This task simplifies a complicated historical investigation for teaching.</p>
     </div>
 
     <div class="panel" id="p-tools" role="tabpanel">
@@ -427,7 +427,7 @@ $("useSel").onclick=()=>{if(state.sel)$("pick").value=state.sel.letter;};
 function report(){
   const ev=EVID.filter(e=>e.f()).map(e=>"- "+e.t).join("\n");
   const p=byLetter($("pick").value);
-  return `Broad Street cholera game: my report\nPump chosen: ${p.letter}${state.done?" ("+p.real+")":""}\nWrong calls before this: ${state.wrong}\nEvidence gathered (${evCount()}/${EVID.length}):\n${ev}\nMy reasoning: ${$("why").value||"(none written)"}`;
+  return `Broad Street cholera research task: my report\nPump chosen: ${p.letter}${state.done?" ("+p.real+")":""}\nWrong calls before this: ${state.wrong}\nEvidence gathered (${evCount()}/${EVID.length}):\n${ev}\nMy reasoning: ${$("why").value||"(none written)"}`;
 }
 $("copyRep").onclick=()=>{const t=report();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$("verdictOut").innerHTML='<div class="note good">Report copied. Paste it into your submission.</div>'}).catch(()=>{$("verdictOut").innerHTML='<div class="note"><pre style="white-space:pre-wrap">'+t.replace(/</g,"&lt;")+'</pre></div>'});};
 $("accuse").onclick=()=>{
@@ -452,7 +452,7 @@ function win(p){
   drawNames();renderTable();selectPump(p);
   const ev=evCount();
   const rank=(state.wrong===0&&ev>=6)?"Chief Medical Officer":state.wrong<=1&&ev>=4?"Epidemiologist":state.wrong<=3?"Inquiring Physician":"Persistent Investigator";
-  $("verdictOut").innerHTML=`<div class="note good"><b>Handle removed.</b> Pump ${p.letter} was the <b>${p.real}</b> pump. Rank: <b>${rank}</b> (evidence ${ev}/${EVID.length}, wrong calls ${state.wrong}). Open the Debrief tab.</div><p><button class="btn alt" id="copyRep2">Copy my report</button></p>`;
+  $("verdictOut").innerHTML=`<div class="note good"><b>Handle removed.</b> Pump ${p.letter} was the <b>${p.real}</b> pump. Outcome: <b>${rank}</b> (evidence ${ev}/${EVID.length}, wrong calls ${state.wrong}). Open the Debrief tab.</div><p><button class="btn alt" id="copyRep2">Copy my report</button></p>`;
   $("copyRep2").onclick=$("copyRep").onclick;
   buildDebrief(p);showTab("debrief");
 }

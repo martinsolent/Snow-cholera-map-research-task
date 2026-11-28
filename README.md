@@ -1,9 +1,9 @@
-# The Broad Street Pump: a cholera detective game
+# The Broad Street Pump: a cholera research task
 
-An interactive map game for undergraduate **research methods**. Students play Dr John Snow during the 1854 cholera outbreak in Soho, London. They analyse real data and gather local evidence to work out which water pump caused the outbreak.
+An interactive map task for undergraduate **research methods**. Students take the role of Dr John Snow during the 1854 cholera outbreak in Soho, London. They analyse real data and gather local evidence to work out which water pump caused the outbreak.
 
-- **File:** `broad-street-pump-game.html` (a single self-contained file: HTML, CSS and JavaScript, no internet connection needed)
-- **Time:** 30–45 minutes to play, plus 20–30 minutes of seminar discussion
+- **File:** `index.html` (a single self-contained file: HTML, CSS and JavaScript, no internet connection needed). The explainer video and its captions are in `out-puts/videos/`.
+- **Time:** 30–45 minutes to complete, plus 20–30 minutes of seminar discussion
 - **Works in:** any modern browser on desktop or tablet. It can be hosted on GitHub Pages or embedded in Moodle.
 
 ---
@@ -24,7 +24,7 @@ John Snow, a London physician, thought cholera spread through **contaminated wat
 
 Snow was not the first person to map disease. His work is a landmark because he **combined spatial data with qualitative evidence to test a hypothesis**, which is a core idea in research methods.
 
-> **A note on the popular story:** deaths had already peaked (2 September) and were falling before the handle was removed. Many residents had also fled the area. Removing the handle probably helped, but the data alone can't prove that it ended the outbreak. The game's debrief asks students to think about this.
+> **A note on the popular story:** deaths had already peaked (2 September) and were falling before the handle was removed. Many residents had also fled the area. Removing the handle probably helped, but the data alone can't prove that it ended the outbreak. The task's debrief asks students to think about this.
 
 ---
 
@@ -46,7 +46,7 @@ By the end of the activity, students should be able to:
 ### Your role
 You are Dr John Snow. You need to find out which of the 13 pumps is causing the outbreak and convince the parish Board of Guardians to close it.
 
-The pumps are labelled **A to M at random** each time the game loads, so you can't guess from the names. You need to work it out from the evidence.
+The pumps are labelled **A to M at random** each time the task loads, so you can't guess from the names. You need to work it out from the evidence.
 
 ### The map
 | Symbol | Meaning |
@@ -88,7 +88,7 @@ For each one, ask yourself: **does this support H1 or H2, and why?**
 ### Step 4: Verdict
 - You need **at least 3 pieces of evidence** before the Board will listen.
 - Choose a pump and write **1–3 sentences** explaining your reasoning, citing your evidence.
-- **Be careful:** a wrong call costs a day, and the game shows how many people really died that day.
+- **Be careful:** a wrong call costs a day, and the task shows how many people really died that day.
 - Use **Copy my report** to save your answer for submission.
 
 ### Step 5: Debrief
@@ -98,8 +98,8 @@ When you identify the right pump, the handle comes off and the **Debrief** tab o
 - What made Snow's argument work
 - Discussion questions for your seminar
 
-### Ranks
-Your rank depends on how much evidence you gathered and how many wrong calls you made: **Chief Medical Officer**, **Epidemiologist**, **Inquiring Physician** or **Persistent Investigator**. Aim for at least 6 pieces of evidence and no wrong calls.
+### Your outcome
+Your outcome depends on how much evidence you gathered and how many wrong calls you made: **Chief Medical Officer**, **Epidemiologist**, **Inquiring Physician** or **Persistent Investigator**. Aim for at least 6 pieces of evidence and no wrong calls.
 
 ---
 
@@ -138,7 +138,7 @@ Then add a short reflection (150–250 words) answering:
 - **Hosting:**
   - *GitHub Pages:* commit the HTML file to your repository and link to it.
   - *Moodle:* upload it as a File resource set to "open", or embed it in a Page using an `<iframe>` pointing at the hosted URL.
-- **Replay:** the pump letters are re-shuffled every time the page loads, so students can replay it or compare their results.
+- **Repeating the task:** the pump letters are re-shuffled every time the page loads, so students can repeat it or compare their results.
 
 ---
 
