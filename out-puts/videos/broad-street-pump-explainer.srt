@@ -15,29 +15,37 @@ Snow mapped every death at the victim's home. With the Reverend Henry Whitehead,
 Your job is to test two competing hypotheses. If miasma is right, deaths should follow bad smells and low ground. If water is right, deaths should centre on a single source. Find the pump responsible, and convince the authorities to close it.
 
 5
-00:01:05,650 --> 00:01:21,116
-Here's the task. Each red dot is a death, plotted at the victim's home. The blue circles are the thirteen public pumps. They're lettered at random every time, so you can't guess from the names. Read the brief, and watch your evidence board fill up.
+00:01:05,650 --> 00:01:18,300
+When you open the task, click Begin. A short intro, with sound, takes you back to Soho in 1854, and shows the deaths mounting day by day. You can skip it at any time.
 
 6
-00:01:22,016 --> 00:01:34,112
-Step two: analyse. Click a pump to see how many deaths are nearer to it than to any other. Compare every pump in the table, and use the ring tool to count deaths and measure density.
+00:01:19,216 --> 00:01:34,683
+Here's the task. Each red dot is a death, plotted at the victim's home. The blue circles are the thirteen public pumps. They're lettered at random every time, so you can't guess from the names. Read the brief, and watch your evidence board fill up.
 
 7
-00:01:35,016 --> 00:01:44,723
-Switch on the map layers. You can colour each death by its nearest pump, or show the area each pump serves. Look for where the pattern is strongest.
+00:01:35,583 --> 00:01:47,679
+Step two: analyse. Click a pump to see how many deaths are nearer to it than to any other. Compare every pump in the table, and use the ring tool to count deaths and measure density.
 
 8
-00:01:45,616 --> 00:01:59,846
-Step three: interview. Click the gold diamonds and the cards to gather local knowledge: the workhouse, the brewery, and a death far away in Hampstead. For each one, ask yourself: does this support miasma, or water?
+00:01:48,583 --> 00:01:58,290
+Switch on the map layers. You can colour each death by its nearest pump, or show the area each pump serves. Look for where the pattern is strongest.
 
 9
-00:02:00,750 --> 00:02:15,491
-Step four: the verdict. Once you have at least three pieces of evidence, choose a pump and justify it in one to three sentences. Be careful. A wrong call costs a day, and the task shows how many people really died that day.
+00:01:59,183 --> 00:02:13,412
+Step three: interview. Click the gold diamonds and the cards to gather local knowledge: the workhouse, the brewery, and a death far away in Hampstead. For each one, ask yourself: does this support miasma, or water?
 
 10
-00:02:16,383 --> 00:02:28,201
-Get it right, and the pump handle comes off. The debrief reveals the real pump names, shows the epidemic curve, and asks you to test a popular myth about how the outbreak ended.
+00:02:14,316 --> 00:02:29,057
+Step four: the verdict. Once you have at least three pieces of evidence, choose a pump and justify it in one to three sentences. Be careful. A wrong call costs a day, and the task shows how many people really died that day.
 
 11
-00:02:29,116 --> 00:02:45,393
-To finish, click copy my report, and paste it into your submission. Add a short reflection of one hundred and fifty to two hundred and fifty words. Which evidence was most persuasive? And what are the limitations of the data? Good luck, detective.
+00:02:29,949 --> 00:02:43,667
+Stuck? Click the help button in the bottom corner. It tells you what to do next, and gives hints that reveal a little more each time, without naming the pump. And if you want to begin again, use the start again button at the top.
+
+12
+00:02:44,583 --> 00:02:59,345
+Get it right, and the pump handle comes off. The debrief shows the real pump names and the epidemic curve. Then open “What Snow’s work means for research” to see how his methods are still used across many subjects today.
+
+13
+00:03:00,249 --> 00:03:15,801
+To finish, click copy my report, and paste it into your submission. Add a short reflection of 150–250 words. Which evidence was most persuasive? And what are the limitations of the data? Good luck.
