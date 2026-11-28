@@ -3,7 +3,6 @@
 An interactive map task for undergraduate **research methods**. Students take the role of Dr John Snow during the 1854 cholera outbreak in Soho, London. They analyse real data and gather local evidence to work out which water pump caused the outbreak.
 
 - **File:** `index.html` (a single self-contained file: HTML, CSS and JavaScript, no internet connection needed). The explainer video and its captions are in `out-puts/videos/`.
-- **Time:** 30–45 minutes to complete, plus 20–30 minutes of seminar discussion
 - **Works in:** any modern browser on desktop or tablet. It can be hosted on GitHub Pages or embedded in Moodle.
 
 ---
@@ -58,6 +57,7 @@ The pumps are labelled **A to M at random** each time the task loads, so you can
 - **Zoom:** scroll, or use the **+ / −** buttons. Use **↺** to reset the view.
 - **Pan:** click and drag the map.
 - **Inspect:** hover over or click any dot or pump.
+- **Start again:** the button in the top bar takes you back to the beginning. It clears your evidence, any wrong calls and your verdict, and shuffles the pump letters. If you've already started, click it twice to confirm.
 
 ### Step 1: Brief
 Read the background and the two hypotheses:

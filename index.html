@@ -13,7 +13,11 @@
 body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper);line-height:1.45}
 header{padding:.7rem 1rem;background:var(--ink);color:var(--paper);display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:baseline;justify-content:space-between}
 header h1{margin:0;font-size:1.25rem;letter-spacing:.02em}
-header .meta{font-size:.9rem;opacity:.9}
+header .meta{font-size:.9rem}
+.restart{font:inherit;font-size:.85rem;margin-left:.4rem;padding:.25rem .65rem;border:1px solid var(--paper);background:transparent;color:var(--paper);border-radius:4px;cursor:pointer}
+.restart:hover{background:var(--paper);color:var(--ink)}
+.restart.confirm{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:bold}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr);gap:.8rem;padding:.8rem;max-width:1500px;margin:0 auto}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}}
 .card{background:var(--white);border:1px solid var(--rule);border-radius:6px}
@@ -75,7 +79,7 @@ ol.q li{margin:.4rem 0}
 <body>
 <header>
   <h1>The Broad Street Pump &mdash; Soho, London, 1854</h1>
-  <div class="meta"><span id="hdate">Monday 4 September 1854</span> &nbsp;|&nbsp; Evidence: <b id="hev">0</b>/<span id="hevmax">0</span> &nbsp;|&nbsp; Wrong calls: <b id="hwrong">0</b></div>
+  <div class="meta"><span id="hdate">Monday 4 September 1854</span> &nbsp;|&nbsp; Evidence: <b id="hev">0</b>/<span id="hevmax">0</span> &nbsp;|&nbsp; Wrong calls: <b id="hwrong">0</b> &nbsp;<button type="button" id="restart" class="restart" aria-describedby="restartHint">&#8634; Start again</button><span id="restartHint" class="sr"> Clears your evidence and verdict and returns the task to the beginning. Pump letters are shuffled again.</span></div>
 </header>
 
 <div class="wrap">
@@ -501,6 +505,17 @@ function buildDebrief(p){
   <p class="small"><b>Sources used to prepare the clues:</b> Wikipedia, <i>1854 Broad Street cholera outbreak</i>; UCLA Fielding SPH, <i>John Snow</i> site; Cholera and the Thames; R package HistData (<i>Snow</i> dataset); Koch &amp; Denike (2009), <i>Social Science &amp; Medicine</i> 69, 1246&ndash;1251. Workhouse inmate figures vary between accounts (530&ndash;535).</p>`;
   $("toggleTbl").onclick=()=>$("tbl").classList.toggle("hidden");
 }
+
+/* ---------- start again ---------- */
+let restartTimer=null;
+$("restart").addEventListener("click",()=>{
+  const b=$("restart");
+  const untouched=evCount()===0&&state.wrong===0&&!state.done&&!$("why").value;
+  if(untouched||b.classList.contains("confirm")){window.scrollTo(0,0);location.reload();return;}
+  b.classList.add("confirm");b.textContent="Click again to start over";
+  clearTimeout(restartTimer);
+  restartTimer=setTimeout(()=>{b.classList.remove("confirm");b.innerHTML="&#8634; Start again";},4000);
+});
 
 /* init */
 renderEvi();renderClues();renderTable();
