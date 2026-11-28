@@ -3,7 +3,7 @@
 An interactive map task for undergraduate **research methods**. Students take the role of Dr John Snow during the 1854 cholera outbreak in Soho, London. They analyse real data and gather local evidence to work out which water pump caused the outbreak.
 
 - **Files:** `index.html` holds the whole task (HTML, CSS and JavaScript, no internet connection needed). The intro soundscape is `out-puts/audio/victorian-street.mp3`; without it the task still works, just silently. The student explainer video and its captions are in `out-puts/videos/`.
-- **For tutors:** [`session-guide.md`](session-guide.md) walks through setting up, every step students see (with screenshots), support, expectations and the wrap-up. There's also a tutor explainer video, `out-puts/videos/tutor-guide-explainer.mp4`, with captions. The guide gives away the answer, so share it with tutors only.
+- **For tutors:** [`session-guide.html`](session-guide.html) (also as [`session-guide.md`](session-guide.md)) walks through setting up, every step students see (with screenshots), support, expectations and the wrap-up. There's also a tutor explainer video, `out-puts/videos/tutor-guide-explainer.mp4`, with captions. The guide gives away the answer, so share it with tutors only.
 - **Works in:** any modern browser on desktop or tablet. It can be hosted on GitHub Pages or embedded in Moodle.
 
 ---
