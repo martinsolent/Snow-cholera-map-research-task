@@ -165,3 +165,11 @@ Then add a short reflection (150–250 words) answering:
 - UCLA Fielding School of Public Health, *John Snow* site: https://epi-snow.ph.ucla.edu/
 - Cholera and the Thames, *Dr John Snow and Reverend Whitehead*: https://www.choleraandthethames.co.uk/cholera-in-london/cholera-in-soho/
 - HistData documentation: https://rdrr.io/cran/HistData/man/Snow.html
+
+---
+
+## 8. Licence
+
+- **`index.html`** (the task, with its embedded data) is released under the **GNU General Public License v3.0**. See [`LICENSE`](LICENSE). The Snow data comes from the HistData R package, which is licensed GPL-2 or GPL-3, so the page that contains it is shared under the GPL too.
+- **Everything else** (this README, the tutor session guide, the slides, the videos and captions, the audio and the screenshots) is released under the **MIT licence**. See [`LICENSE-MIT`](LICENSE-MIT).
+- Facts about the 1854 outbreak are credited to the sources in section 7. No images from those sources are reused here.
