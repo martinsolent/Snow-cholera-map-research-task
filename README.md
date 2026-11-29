@@ -3,7 +3,8 @@
 An interactive map task for undergraduate **research methods**. Students take the role of Dr John Snow during the 1854 cholera outbreak in Soho, London. They analyse real data and gather local evidence to work out which water pump caused the outbreak.
 
 - **Files:** `index.html` holds the whole task (HTML, CSS and JavaScript, no internet connection needed). The intro soundscape is `out-puts/audio/victorian-street.mp3`; without it the task still works, just silently. The student explainer video and its captions are in `out-puts/videos/`.
-- **For tutors:** [`session-guide.html`](session-guide.html) (also as [`session-guide.md`](session-guide.md)) walks through setting up, every step students see (with screenshots), support, expectations and the wrap-up. There's also a tutor explainer video, `out-puts/videos/tutor-guide-explainer.mp4`, with captions. The guide gives away the answer, so share it with tutors only.
+- **For tutors:** the [tutor session guide](https://martinsolent.github.io/Snow-cholera-map-research-task/session-guide.html) opens as a normal web page. It walks through setting up, every step students see (with screenshots), support, expectations and the wrap-up, and it has the tutor explainer video at the top. There is also a [Markdown copy](session-guide.md) if you prefer to read it on GitHub. The guide gives away the answer, so share it with tutors only.
+- **Slides:** a short introduction deck for the start of the session, [downloadable as a PDF](https://martinsolent.github.io/Snow-cholera-map-research-task/out-puts/slides/john-snow-intro-slides.pdf) (8 slides). It does not reveal the answer, so it is fine to show to students.
 - **Works in:** any modern browser on desktop or tablet. It can be hosted on GitHub Pages or embedded in Moodle.
 
 ---
