@@ -138,6 +138,32 @@ ol.q li{margin:.4rem 0}
 .sp-enter{font:inherit;font-size:clamp(1.1rem,2.2vw,1.35rem);padding:.8rem 2.2rem;margin-top:1rem;border:2px solid #d9a441;background:#d9a441;color:#1c160e;border-radius:6px;cursor:pointer;font-weight:bold;letter-spacing:.04em;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .8s ease,transform .8s ease,background .2s}
 #splash.ready .sp-enter{opacity:1;transform:none;pointer-events:auto}
 .sp-enter:hover{background:#f4ecd8;border-color:#f4ecd8}
+.sp-acts{display:flex;flex-wrap:wrap;gap:.9rem 1.2rem;justify-content:center;align-items:center;margin-top:1rem}
+.sp-acts .sp-enter{margin-top:0}
+.sp-watch{font:inherit;font-size:clamp(1.1rem,2.2vw,1.35rem);padding:.8rem 2.2rem;border:2px solid #d9a441;background:#d9a441;color:#1c160e;border-radius:6px;cursor:pointer;font-weight:bold;letter-spacing:.04em;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .8s ease,transform .8s ease,background .2s}
+#splash.ready .sp-watch{opacity:1;transform:none;pointer-events:auto}
+.sp-watch:hover{background:#f4ecd8;border-color:#f4ecd8}
+.sp-acts .sp-enter{background:transparent;color:#f4ecd8;border-color:rgba(244,236,216,.7)}
+.sp-acts .sp-enter:hover{background:#f4ecd8;color:#1c160e}
+.sp-watch:focus-visible,.sp-vlink:focus-visible,.sp-vbtn:focus-visible{outline:3px solid #f4ecd8;outline-offset:3px}
+.sp-vh{font-size:clamp(1.5rem,3.4vw,2.4rem);margin:0}
+.sp-vwrap{width:min(94vw,880px)}
+.sp-vwrap video{display:block;width:100%;aspect-ratio:16/9;background:#000;border:1px solid rgba(244,236,216,.35);border-radius:4px}
+.sp-vfail{display:none;text-align:left;background:rgba(0,0,0,.45);border:1px solid #d9a441;border-radius:6px;padding:1.2rem 1.4rem;font-size:1.05rem;line-height:1.5}
+.sp-vfail p{margin:0 0 .7rem}
+.sp-vfail ul{margin:.3rem 0 .2rem 1.2rem;padding:0}
+.sp-vfail li{margin:.25rem 0}
+.sp-vwrap.failed video{display:none}
+.sp-vwrap.failed .sp-vfail{display:block}
+.sp-vhelp{font-size:.95rem;margin:.6rem 0 0;opacity:.85;text-align:center}
+.sp-vlink{color:#f4ecd8}
+.sp-vbtn{font:inherit;font-size:1rem;padding:.55rem 1.4rem;border:2px solid rgba(244,236,216,.7);background:transparent;color:#f4ecd8;border-radius:6px;cursor:pointer}
+.sp-vbtn:hover{background:#f4ecd8;color:#1c160e}
+.sp-vbtn.main{background:#d9a441;border-color:#d9a441;color:#1c160e;font-weight:bold}
+.sp-vbtn.main:hover{background:#f4ecd8;border-color:#f4ecd8}
+#splash.video .sp-sound{display:none}
+#splash.video .sp-credit{display:none}
+#sp6{justify-content:flex-start;overflow-y:auto;padding-top:2.2rem}
 .sp-enter:focus-visible,.sp-skip:focus-visible,.sp-credit a:focus-visible{outline:3px solid #f4ecd8;outline-offset:3px}
 .sp-skip{position:absolute;right:1.2rem;bottom:1.1rem;z-index:3;font:inherit;font-size:.9rem;padding:.45rem 1rem;background:rgba(0,0,0,.35);color:#f4ecd8;border:1px solid rgba(244,236,216,.6);border-radius:4px;cursor:pointer}
 .sp-skip:hover{background:rgba(244,236,216,.15)}
@@ -418,7 +444,34 @@ ol.q li{margin:.4rem 0}
     <p class="sp-cap sp-in">One doctor doesn&rsquo;t believe it&rsquo;s the air. He suspects the water.</p>
     <p class="sp-cap sp-in d1">To persuade the authorities, he needs evidence.</p>
     <p class="sp-you sp-in d2">You are Dr John Snow.</p>
-    <button type="button" class="sp-enter" id="spEnter">Enter task</button>
+    <div class="sp-acts">
+      <button type="button" class="sp-watch" id="spWatch">Watch the introduction video</button>
+      <button type="button" class="sp-enter" id="spEnter">Enter task</button>
+    </div>
+  </div>
+  <div class="sp-scene" id="sp6">
+    <h2 class="sp-vh">Introduction to the task</h2>
+    <div class="sp-vwrap" id="spVWrap">
+      <video id="spVideo" controls preload="none" playsinline poster="out-puts/images/intro-video-poster.jpg">
+        <source src="out-puts/videos/broad-street-pump-explainer.mp4" type="video/mp4">
+        <track kind="captions" src="out-puts/videos/broad-street-pump-explainer.vtt" srclang="en" label="English">
+        Your browser can&rsquo;t play this video.
+      </video>
+      <div class="sp-vfail" id="spVFail" role="alert">
+        <p><b>The video won&rsquo;t play here.</b> This can happen on university networks or locked-down browsers. You can still do the task. Try one of these:</p>
+        <ul>
+          <li><a class="sp-vlink" href="video.html" target="_blank" rel="noopener">Open the video page</a> (plays it on its own page, with the transcript)</li>
+          <li><a class="sp-vlink" href="out-puts/videos/broad-street-pump-explainer.mp4" download>Download the video</a> and play it on your computer</li>
+          <li><a class="sp-vlink" href="video.html#transcript" target="_blank" rel="noopener">Read the transcript</a> instead</li>
+        </ul>
+        <p><button type="button" class="sp-vbtn" id="spVRetry">Try again</button></p>
+      </div>
+      <p class="sp-vhelp" id="spVHelp">Trouble playing it? <a class="sp-vlink" href="video.html" target="_blank" rel="noopener">Open the video page</a> or <a class="sp-vlink" href="video.html#transcript" target="_blank" rel="noopener">read the transcript</a>. Use the CC button for captions.</p>
+    </div>
+    <div class="sp-acts">
+      <button type="button" class="sp-vbtn" id="spVBack">Back</button>
+      <button type="button" class="sp-vbtn main" id="spVEnter">Enter task</button>
+    </div>
   </div>
   <button type="button" class="sp-sound" id="spSound" aria-pressed="true">Sound: on</button>
   <button type="button" class="sp-skip" id="spSkip">Skip intro</button>
@@ -464,6 +517,7 @@ ol.q li{margin:.4rem 0}
       <p>Cholera has struck the Broad Street area of Soho. Within days hundreds of people have died. Most doctors believe the disease spreads through foul air (<i>miasma</i>). You suspect something else: that it travels in <b>contaminated drinking water</b>.</p>
       <p>The map shows <b>578 deaths</b> (red dots, plotted at the victims' homes) and <b>13 public pumps</b> (blue circles, lettered at random so you can't just guess from the name). Your job is to find the pump responsible and persuade the parish Board of Guardians to act.</p>
       <div class="note"><b>Two competing hypotheses</b><br>H1 &mdash; <i>Miasma:</i> disease spreads through bad air, so deaths should follow smells, wind and low ground.<br>H2 &mdash; <i>Water:</i> disease spreads through one contaminated water source, so deaths should centre on a single pump.</div>
+      <p>New to the task? <a href="video.html" target="_blank" rel="noopener">Watch the introduction video</a> (opens on its own page, with a transcript).</p>
       <h3>How to complete the task</h3>
       <ol>
         <li><b>Analyse</b> &mdash; select pumps, compare how many deaths are nearest each one, draw rings, switch on map layers.</li>
@@ -933,6 +987,7 @@ renderEvi();renderClues();renderTable();
 const sp=document.getElementById("splash");if(!sp)return;
 let skipAll=false;
 try{skipAll=sessionStorage.getItem("bsSkipSplash")==="1";sessionStorage.removeItem("bsSkipSplash");}catch(e){}
+if(/[?&]skipintro\b/.test(location.search))skipAll=true;
 if(skipAll){sp.remove();return;}
 const root=document.documentElement;root.style.overflow="hidden";
 const main=document.querySelectorAll("header,.wrap");main.forEach(e=>e.setAttribute("aria-hidden","true"));
@@ -970,8 +1025,8 @@ function runMap(){
 function finish(fast){
   T.forEach(clearTimeout);T.length=0;
   if(fast)fadeOut(900);
-  show(scenes.length-1);
-  setTimeout(()=>{sp.classList.add("ready");document.getElementById("spEnter").focus();},fast?400:3600);
+  show(5);
+  setTimeout(()=>{sp.classList.add("ready");document.getElementById("spWatch").focus();},fast?400:3600);
 }
 function enter(){
   sp.classList.add("leaving");fadeOut(900);
@@ -994,6 +1049,26 @@ function begin(){
 }
 document.getElementById("spBegin").addEventListener("click",begin);
 document.getElementById("spEnter").addEventListener("click",enter);
+document.getElementById("spVEnter").addEventListener("click",()=>{const v=document.getElementById("spVideo");try{v.pause();}catch(e){}enter();});
+/* intro video step, with fallbacks */
+(function(){
+  const v=document.getElementById("spVideo"),wrap=document.getElementById("spVWrap"),help=document.getElementById("spVHelp");
+  let timer=null,fails=0;
+  function fail(){if(wrap.classList.contains("failed"))return;wrap.classList.add("failed");help.style.display="none";clearTimeout(timer);try{v.pause();}catch(e){}}
+  function arm(){clearTimeout(timer);timer=setTimeout(()=>{if(v.readyState<1)fail();},10000);}
+  v.addEventListener("error",fail);
+  const src=v.querySelector("source");if(src)src.addEventListener("error",fail);
+  v.addEventListener("loadedmetadata",()=>clearTimeout(timer));
+  document.getElementById("spVRetry").addEventListener("click",()=>{wrap.classList.remove("failed");help.style.display="";fails++;v.load();arm();});
+  document.getElementById("spWatch").addEventListener("click",()=>{
+    T.forEach(clearTimeout);T.length=0;fadeOut(600);
+    sp.classList.add("video");show(6);
+    if(!(v.canPlayType&&v.canPlayType("video/mp4"))){fail();return;}
+    v.preload="metadata";v.load();arm();
+    setTimeout(()=>{try{v.focus({preventScroll:true});}catch(e){}},300);
+  });
+  document.getElementById("spVBack").addEventListener("click",()=>{try{v.pause();}catch(e){}sp.classList.remove("video");show(5);setTimeout(()=>document.getElementById("spWatch").focus(),300);});
+})();
 document.getElementById("spSkip").addEventListener("click",()=>finish(true));
 sp.addEventListener("keydown",e=>{if(e.key==="Escape"&&!sp.classList.contains("ready"))finish(true);});
 if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){finish(true);return;}

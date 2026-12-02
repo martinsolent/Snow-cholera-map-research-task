@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Introduction video: The Broad Street Pump research task</title>
+<!--
+  The Broad Street Pump: a cholera research task
+  Copyright (c) 2026 Martin Reid. Released under the MIT licence (see LICENSE-MIT).
+-->
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#1c160e;color:#f4ecd8;font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+main{max-width:56rem;margin:0 auto;padding:2rem 1.2rem 3rem}
+.kick{font-size:.9rem;letter-spacing:.25em;text-transform:uppercase;color:#d9a441;margin:0 0 .4rem}
+h1{font-size:clamp(1.8rem,5vw,2.8rem);margin:0 0 1rem;line-height:1.1}
+h2{font-size:1.4rem;margin:2rem 0 .6rem}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000;border:1px solid rgba(244,236,216,.35);border-radius:4px}
+a{color:#f4ecd8}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #d9a441;outline-offset:3px}
+.fail{display:none;border:1px solid #d9a441;border-radius:6px;padding:1rem 1.2rem;background:rgba(0,0,0,.4);margin-top:1rem}
+.fail.show{display:block}
+.fail p{margin:.2rem 0 .6rem}
+.go{display:inline-block;margin-top:1.4rem;padding:.8rem 2rem;background:#d9a441;color:#1c160e;border-radius:6px;font-weight:bold;text-decoration:none;font-size:1.15rem}
+.go:hover{background:#f4ecd8}
+.small{font-size:.95rem;opacity:.9}
+#transcript p{max-width:42rem}
+details summary{cursor:pointer;font-size:1.2rem;font-weight:bold}
+</style>
+</head>
+<body>
+<main>
+  <p class="kick">Research methods task</p>
+  <h1>Introduction to the Broad Street Pump task</h1>
+  <p>A short video that sets the scene (Soho, 1854), explains what you will be doing and how the task works. Watch it first if you can, then go into the task.</p>
+
+  <video id="v" controls preload="metadata" playsinline poster="out-puts/images/intro-video-poster.jpg">
+    <source src="out-puts/videos/broad-street-pump-explainer.mp4" type="video/mp4">
+    <track kind="captions" src="out-puts/videos/broad-street-pump-explainer.vtt" srclang="en" label="English">
+    Your browser can&rsquo;t play this video. <a href="out-puts/videos/broad-street-pump-explainer.mp4">Download it</a> or read the transcript below.
+  </video>
+  <div class="fail" id="fail" role="alert">
+    <p><b>The video won&rsquo;t play in this browser or on this network.</b></p>
+    <p>You can <a href="out-puts/videos/broad-street-pump-explainer.mp4" download>download the video</a> and play it on your computer, or read the transcript below. If you are on a university machine, a different browser may work, or try a personal device. You can still do the task without the video.</p>
+  </div>
+  <p class="small">Video length about three minutes. Use the CC button for captions.</p>
+
+  <a class="go" href="index.html?skipintro=1">Go to the task</a>
+
+  <h2 id="transcript-h">Transcript</h2>
+  <details id="transcript">
+    <summary>Show the transcript</summary>
+<p>Welcome. In this research task, you'll step into the shoes of Doctor John Snow, during the cholera outbreak in Soho, London, in 1854.</p>
+<p>In late August 1854, more than five hundred people died in about ten days around Broad Street. Most doctors blamed foul air, known as miasma. John Snow suspected something else: contaminated drinking water.</p>
+<p>Snow mapped every death at the victim's home. With the Reverend Henry Whitehead, he talked to residents about where they got their water. And he explained the exceptions, instead of ignoring them. That mix of spatial data and local knowledge is why this case matters in research methods.</p>
+<p>Your job is to test two competing hypotheses. If miasma is right, deaths should follow bad smells and low ground. If water is right, deaths should centre on a single source. Find the pump responsible, and convince the authorities to close it.</p>
+<p>When you open the task, click Begin. A short intro, with sound, takes you back to Soho in 1854, and shows the deaths mounting day by day. You can skip it at any time.</p>
+<p>Here's the task. Each red dot is a death, plotted at the victim's home. The blue circles are the thirteen public pumps. They're lettered at random every time, so you can't guess from the names. Read the brief, and watch your evidence board fill up.</p>
+<p>Step two: analyse. Click a pump to see how many deaths are nearer to it than to any other. Compare every pump in the table, and use the ring tool to count deaths and measure density.</p>
+<p>Switch on the map layers. You can colour each death by its nearest pump, or show the area each pump serves. Look for where the pattern is strongest.</p>
+<p>Step three: interview. Click the gold diamonds and the cards to gather local knowledge: the workhouse, the brewery, and a death far away in Hampstead. For each one, ask yourself: does this support miasma, or water?</p>
+<p>Step four: the verdict. Once you have at least three pieces of evidence, choose a pump and justify it in one to three sentences. Be careful. A wrong call costs a day, and the task shows how many people really died that day.</p>
+<p>Stuck? Click the help button in the bottom corner. It tells you what to do next, and gives hints that reveal a little more each time, without naming the pump. And if you want to begin again, use the start again button at the top.</p>
+<p>Get it right, and the pump handle comes off. The debrief shows the real pump names and the epidemic curve. Then open “What Snow’s work means for research” to see how his methods are still used across many subjects today.</p>
+<p>To finish, click copy my report, and paste it into your submission. Add a short reflection of 150–250 words. Which evidence was most persuasive? And what are the limitations of the data? Good luck.</p>
+  </details>
+</main>
+<script>
+(function(){
+  var v=document.getElementById("v"),f=document.getElementById("fail"),t=null;
+  function fail(){f.classList.add("show");var d=document.getElementById("transcript");if(d)d.open=true;}
+  v.addEventListener("error",fail);
+  var s=v.querySelector("source");if(s)s.addEventListener("error",fail);
+  v.addEventListener("loadedmetadata",function(){clearTimeout(t);});
+  t=setTimeout(function(){if(v.readyState<1)fail();},10000);
+  if(!(v.canPlayType&&v.canPlayType("video/mp4")))fail();
+  if(location.hash==="#transcript"){var d=document.getElementById("transcript");if(d)d.open=true;}
+})();
+</script>
+</body>
+</html>

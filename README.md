@@ -45,7 +45,9 @@ By the end of the activity, students should be able to:
 ## 3. Student instructions
 
 ### The intro
-When the page opens, click **Begin** to start a short animated intro that takes you back to London in 1854. It has a soundscape of a busy Victorian street, so turn your sound on. You can turn it off with the **Sound** button. When the intro finishes, click **Enter task**. You can skip it at any time with **Skip intro** or the Esc key. Using **Start again** takes you straight back to the task without replaying the intro.
+When the page opens, click **Begin** to start a short animated intro that takes you back to London in 1854. It has a soundscape of a busy Victorian street, so turn your sound on. You can turn it off with the **Sound** button. When the intro finishes, click **Watch the introduction video** for a short video that explains the task (use the CC button for captions), or click **Enter task** to go straight in. You can skip it at any time with **Skip intro** or the Esc key. Using **Start again** takes you straight back to the task without replaying the intro.
+
+The same video is also on its own page, [`video.html`](video.html), with a transcript and a **Go to the task** button. A link to it is in the Brief tab.
 
 ### Your role
 You are Dr John Snow. You need to find out which of the 13 pumps is causing the outbreak and convince the parish Board of Guardians to close it.
@@ -153,6 +155,7 @@ Then add a short reflection (150–250 words) answering:
 - **Hosting:**
   - *GitHub Pages:* commit the HTML file to your repository and link to it.
   - *Moodle:* upload it as a File resource set to "open", or embed it in a Page using an `<iframe>` pointing at the hosted URL.
+- **If the intro video won't play** (for example on a locked-down university machine or network): the task shows a message with a link to the video page, a download link and a transcript, and students can still enter the task. Reasons it can fail include a network filter blocking video files, a browser or policy that blocks media, or an old browser. Trying another browser or a personal device usually works. The animated intro also skips its motion if the computer is set to reduce animations (a common setting on managed machines), and goes straight to the buttons.
 - **Repeating the task:** the pump letters are re-shuffled every time the page loads, so students can repeat it or compare their results.
 
 ---
